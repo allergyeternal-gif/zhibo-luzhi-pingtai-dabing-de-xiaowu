@@ -1,6 +1,6 @@
 ---
 name: dabing-live-studio
-display_name: 直播录制平台大兵的小屋
+display_name: 直播录制平台大冰的小屋
 display_name_en: Dabing Live Recording Studio
 description: 用本机 Chrome 录制抖音和快手直播，按录像时间关联观众弹幕、互动指标和手动高亮片段。
 description_zh: 录制网页版直播，把画面、声音、弹幕和高亮时间线保存在本机。
@@ -13,7 +13,7 @@ examples_en:
   - "List the highlighted questions and their video offsets."
 version: 1.0.0
 ---
-# 直播录制平台大兵的小屋
+# 直播录制平台大冰的小屋
 
 ## 开始录制
 

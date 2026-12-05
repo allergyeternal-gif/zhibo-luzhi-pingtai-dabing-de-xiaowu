@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "直播录制平台大兵的小屋",
+  "name": "直播录制平台大冰的小屋",
   "description": "在本机录制抖音和快手直播页，同步记录弹幕、数据和高亮。",
   "version": "1.0.0",
   "minimum_chrome_version": "116",
