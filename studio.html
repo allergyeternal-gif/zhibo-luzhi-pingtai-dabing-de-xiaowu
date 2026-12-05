@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>直播录制平台大兵的小屋</title><link rel="stylesheet" href="theme.css">
+<header><b><i></i> 直播录制平台大兵的小屋</b><span id="platform"></span></header>
+<main><section class="monitor"><div class="heading"><h1>录制监看</h1><span id="state">待录制</span></div>
+<div class="screen"><video muted autoplay playsinline></video><p id="blank">开始后在这里查看直播画面</p><time>00:00:00</time></div>
+<div class="tools"><button id="start" class="primary">●　开始录制</button><button id="stop" disabled>停止并保存</button><button id="room">返回直播间 ↗</button></div>
+<p id="notice" role="status">选择保存文件夹后开始。录制期间请保留此控制台。</p>
+<h2>直播数据</h2><div class="metrics"><div>在线人数<strong id="online">—</strong></div><div>点赞<strong id="likes">—</strong></div><div>累计观看<strong id="views">—</strong></div></div>
+<details><summary>指定页面上的采集位置</summary><p>点击项目，再到直播页点选对应数字，或点选包含用户名和正文的一整行弹幕。</p><div id="pickers"></div></details></section>
+<section class="chat"><div class="heading"><h2>实时弹幕</h2><span id="count">0 条</span></div><p>点击弹幕即可在直播画面中高亮 6 秒。</p><div id="feed"><p id="empty">等待新弹幕</p></div></section></main><script src="studio.js"></script></html>
